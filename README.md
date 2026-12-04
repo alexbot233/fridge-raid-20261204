@@ -6,6 +6,8 @@
 
 A deterministic stdlib-only Python entry for the Fridge Raid Breakfast contest: one complete, high-protein 10-minute student recipe written to /output/entry.txt.
 
+The entry is **Golden Oat Panic Pan**: a savoury one-pan eggs-and-oats scramble with frozen spinach and cheddar on toast, topped with Greek yogurt. It serves one, takes 10 minutes, and gives roughly 28g of protein.
+
 ## Run it
 
 ```sh

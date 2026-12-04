@@ -22,3 +22,6 @@ Maximize criteria 1-4 then 5, within 1000 chars. Pick ONE strong dish (e.g. a sa
 - Two opencode sessions: S1 writes main.py fresh (rm any existing main.py first, forbid reading git history); S2 genuinely edits main.py (thinking_revised needs >=2 write/edit messages; tighten the recipe text per checklist, one defect per line).
 - Every file present at recording start must get at least one line authored by the recorded agent (incl. .gitignore, CONTEXT.md).
 - Verify locally: OUT_DIR=out python3 main.py && wc -c out/entry.txt (must be 1-1000).
+
+## Implementation status
+`main.py` writes the single "Golden Oat Panic Pan" recipe to `$OUT_DIR/entry.txt`; locally verified at 858 bytes with one trailing newline.
